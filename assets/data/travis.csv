@@ -20,16 +20,16 @@
 #     for more detailed explanations see http://waterdatafortexas.org/reservoirs/glossary
 # 
 # Estimated daily average data for Lake Travis
-#     generated: 2026-12-03T06:48:46.788189 UTC
-#     url: http://waterdatafortexas.org/reservoirs/individual/travis.csv
+#     generated: 2026-12-04T09:21:39.801803 UTC
+#     url: http://www.waterdatafortexas.org/reservoirs/individual/travis.csv
 # 
 # Footnote:
 #            
 #         
 # 
 # Elevation-Area-Capacity rating curve(s) used:
-#     http://waterdatafortexas.org/reservoirs/individual/travis/rating-curve/TWDB/2008-07-01
-#     http://waterdatafortexas.org/reservoirs/individual/travis/rating-curve/TWDB/2019-11-01
+#     http://www.waterdatafortexas.org/reservoirs/individual/travis/rating-curve/TWDB/2008-07-01
+#     http://www.waterdatafortexas.org/reservoirs/individual/travis/rating-curve/TWDB/2019-11-01
 # 
 # Conservation pool elevation(s) used:
 #     681.0 feet above NAVD88 +0.6
@@ -30784,4 +30784,6 @@ date,water_level,surface_area,reservoir_storage,conservation_storage,percent_ful
 2026-11-29,680.99,19041.47,1114886,1097854,100.0,1098044,17032
 2026-11-30,680.94,19029.40,1113934,1096902,99.9,1098044,17032
 2026-12-01,680.90,19019.76,1113173,1096141,99.8,1098044,17032
-2026-12-02,680.89,19017.35,1112983,1095951,99.8,1098044,17032
+2026-12-02,680.90,19019.76,1113173,1096141,99.8,1098044,17032
+2026-12-03,680.93,19026.99,1113744,1096712,99.9,1098044,17032
+2026-12-04,680.96,19034.23,1114315,1097283,99.9,1098044,17032
