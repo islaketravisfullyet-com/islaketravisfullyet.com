@@ -20,7 +20,7 @@
 #     for more detailed explanations see http://waterdatafortexas.org/reservoirs/glossary
 # 
 # Estimated daily average data for Lake Travis
-#     generated: 2026-12-19T11:39:19.341935 UTC
+#     generated: 2026-12-20T11:53:56.238306 UTC
 #     url: http://www.waterdatafortexas.org/reservoirs/individual/travis.csv
 # 
 # Footnote:
@@ -30801,4 +30801,5 @@ date,water_level,surface_area,reservoir_storage,conservation_storage,percent_ful
 2026-12-16,680.74,18981.44,1110133,1093101,99.5,1098044,17032
 2026-12-17,680.72,18976.68,1109753,1092721,99.5,1098044,17032
 2026-12-18,680.66,18962.40,1108615,1091583,99.4,1098044,17032
-2026-12-19,680.62,18952.88,1107857,1090825,99.3,1098044,17032
+2026-12-19,680.61,18950.50,1107667,1090635,99.3,1098044,17032
+2026-12-20,680.57,18940.98,1106910,1089878,99.3,1098044,17032
